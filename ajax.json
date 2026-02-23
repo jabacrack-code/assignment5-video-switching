@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Ajax Training 1",
+    "content": "In training 1, you will learn how to send a request for data.",
+    "url": "https://www.youtube.com/watch?v=Y-hiKUU7XQI"
+  },
+  {
+    "title": "Ajax Training 2",
+    "content": "Training 2 will explain the content of the data receiving process.",
+    "url": "https://www.youtube.com/watch?v=I7LTqXRVcdg"
+  },
+  {
+    "title": "Ajax Training 3",
+    "content": "In Training 3, you will work on describing the process as a function.",
+    "url": "https://www.youtube.com/watch?v=hOXWY9Ng_KU"
+  }
+]
